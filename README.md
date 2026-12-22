@@ -50,6 +50,13 @@ Para conferir: rode `supabase/teste_seguranca.sql` no SQL Editor. O resultado ap
 2. A pessoa abre o painel, clica em **Criar conta**, confirma o e-mail e entra.
 3. O dono abre **Conta** no menu do painel, digita o e-mail da pessoa, escolhe **Editor** e clica em **Adicionar**.
 
+### Hospedagem (Firebase)
+
+- Projeto Firebase **PainelStudio** (`painelstudio-app`), endereço **https://painelstudio-app.web.app**.
+- Cada envio para a branch `main` publica o site sozinho, pelo workflow `.github/workflows/firebase-hosting.yml`.
+- Não há chave guardada no GitHub. O GitHub se identifica no Google Cloud por Workload Identity Federation (pool `github`, provedor `github-actions`), e só este repositório é aceito. Ele usa a conta de serviço `github-deploy`, que só tem os papéis Administrador do Firebase Hosting, Leitor do Firebase e Consumidor do Service Usage.
+- `firebase.json` define os cabeçalhos de segurança (CSP, HSTS, X-Frame-Options e outros). Se o painel passar a carregar algo de outro site, libere esse endereço no CSP.
+
 ### Ao hospedar o painel
 
 Em **Authentication → URL Configuration** no Supabase:

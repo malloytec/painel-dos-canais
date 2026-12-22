@@ -1,4 +1,6 @@
 # Publica o PainelStudio no Firebase Hosting a cada envio para a branch main.
+# Sem chave guardada: o GitHub se identifica no Google Cloud pelo Workload Identity
+# Federation, e só este repositório (malloytec/painel-dos-canais) é aceito.
 name: Publicar no Firebase
 on:
   push:
@@ -6,14 +8,20 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  id-token: write
+concurrency:
+  group: firebase-deploy
+  cancel-in-progress: false
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: FirebaseExtended/action-hosting-deploy@v0
+      - uses: google-github-actions/auth@v2
         with:
-          repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-          projectId: painelstudio
-          channelId: live
+          workload_identity_provider: projects/564917820637/locations/global/workloadIdentityPools/github/providers/github-actions
+          service_account: github-deploy@painelstudio-app.iam.gserviceaccount.com
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npx --yes firebase-tools@15.39.0 deploy --only hosting --project painelstudio-app --non-interactive
