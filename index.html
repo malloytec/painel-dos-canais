@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PainelStudio</title>
-<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>/* this gets exported as style.css and can be used for the default theming */
@@ -2019,7 +2022,7 @@ function App(){
  const count={personagens:S.chars.length,animais:ANIMAIS.length,objetos:S.objects.length,animacoes:S.anims.length};
  const side=h('nav',{className:'side'+(menu?' open':''),'aria-label':'Menu'},
   h('a',{className:'brand',href:'#geral'},h('span',{className:'logo'},h('svg',{viewBox:'0 0 24 24',width:13,height:13},h('path',{d:'M8 6l10 6-10 6z',style:{fill:'var(--on)'}}))),h('span',{className:'bt'},'PainelStudio')),
-  [NAV[0],{id:'laboratorio',l:'Laboratório',ic:'M9 3h6 M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3 M7.5 15h9'},...NAV.slice(1)].map((n,i)=>n.sec?[h('div',{key:'d'+i,className:'sdiv',role:'separator'}),h('div',{key:i,className:'sh'},n.sec)]:h('a',{key:n.id,className:'nav'+(cur===n.id?' on':''),href:'#'+n.id,title:n.l},n.tone?h('span',{className:'navdot'},h('i',{style:{background:n.tone}})):h(Icon,{d:n.ic}),h('span',{className:'nm'},n.l,n.id==='polark'&&h('span',{className:'films'},' Films')),count[n.id]!=null&&h('span',{className:'ct'},count[n.id]))),
+  [NAV[0],{id:'laboratorio',l:'Laboratório',ic:'M9 3h6 M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3 M7.5 15h9'},...NAV.slice(1)].map((n,i)=>n.sec?[h('div',{key:'d'+i,className:'sdiv',role:'separator'}),h('div',{key:i,className:'sh'},n.sec)]:h('a',{key:n.id,className:'nav'+(cur===n.id?' on':''),href:'#'+n.id,title:n.l},n.tone?h('span',{className:'navdot'},h('i',{style:{background:n.tone}})):h(Icon,{d:n.ic}),h('span',{className:'nm'},n.l),count[n.id]!=null&&h('span',{className:'ct'},count[n.id]))),
   admin?h(CloudChip,{cl,cur}):h('button',{className:'nav',onClick:()=>cl.signOut(),title:'Sair da conta'},h(Icon,{d:'M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3 M10 16l-4-4 4-4 M6 12h10'}),h('span',{className:'nm'},'Sair')),
   h('a',{className:'nav pal'+(cur==='aparencia'?' on':''),href:'#aparencia',title:'Aparência'},h(Icon,{d:'M12 3a9 9 0 1 0 0 18c1 0 1.6-.8 1.6-1.6 0-.9-.7-1.4-.7-2.2 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z M7.5 11.5h.01 M9.5 7.5h.01 M14.5 7.5h.01'}),h('span',{className:'nm'},'Aparência')),
   h('button',{className:'round',onClick:()=>setCol(!col),'aria-label':col?'Expandir menu':'Recolher menu',title:col?'Expandir menu':'Recolher menu','aria-expanded':!col},h(Icon,{d:'M14.5 7l-5 5 5 5'})));
