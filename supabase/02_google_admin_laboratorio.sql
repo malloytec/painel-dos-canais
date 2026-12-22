@@ -175,3 +175,19 @@ create policy lab_admin_delete on public.lab_items for delete to authenticated
 do $$ begin
   alter publication supabase_realtime add table public.lab_items;
 exception when duplicate_object then null; end $$;
+
+-- 8) Membros veem só a contagem do Laboratório (para o aviso "Em andamento")
+create or replace function public.lab_status(ws uuid)
+returns table(na_fila int, para_aprovar int)
+language plpgsql stable security definer set search_path = '' as $$
+begin
+  if private.ws_role(ws) is null then
+    raise exception 'Sem acesso a este estúdio.' using errcode = '42501';
+  end if;
+  return query
+    select count(*) filter (where l.status in ('aguardando','analisando'))::int,
+           count(*) filter (where l.status = 'para_aprovar')::int
+    from public.lab_items l where l.workspace_id = ws;
+end $$;
+revoke all on function public.lab_status(uuid) from public, anon;
+grant execute on function public.lab_status(uuid) to authenticated;
