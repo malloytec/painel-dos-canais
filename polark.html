@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Polark</title>
+<title>Polark Films</title>
 <meta name="claude:search" content="Área de trabalho em estilo de fluxograma com cartões de personagens 3D, cada um com foto, nome no elenco e link para a página do modelo, ligados por conexões nomeadas. Uma página de storyboard lista histórias curtas em primeira pessoa com título, contexto, começo da narração, protagonista, figurantes e quadros de cena. Visual preto com rosa choque, parecido com um quadro de nós do React Flow.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,12 +18,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 </style>
 
 <style>
-/* Polark: o painel manda nas cores; só o nome, os botões da Fab e os pontos de ligação são verdes */
-h1 b,.sbtop h2 b{color:#16a34a!important}
-.fab,.pc a{background:#15803d!important;color:#fff!important}
-.fab:hover,.pc a:hover{background:#166534!important}
-.h{background:#15803d!important;box-shadow:0 0 0 1px #15803d!important}
-.h:hover{background:#166534!important}
+/* Polark Films: segue as cores e o tema do painel; só a palavra "Films" é roxa fixa */
+.films{color:#a855f7!important;font-weight:700}
 .ph img,.sc .top img,.far .sc .mini img,.hero .ph img,.pc img,.pki img,.fr .ph9 img,.av img{object-position:center}
 .ph{height:150px}.h{top:72px}
 </style>
@@ -40,8 +36,8 @@ h1 b{color:var(--pink2);font-weight:700}
 .tools .pri{background:var(--pink);border-color:var(--pink);color:var(--on)}
 </style>
 <header>
-  <h1><b>Polark</b></h1>
-  <div class="sub">Arraste os cartões. Puxe do ponto verde de um animal até outro para ligar. Clique numa ligação para dar nome ou desconectar.</div>
+  <h1><b>Polark</b> <span class="films">Films</span></h1>
+  <div class="sub">Arraste os cartões. Puxe do ponto de ligação de um animal até outro para ligar. Clique numa ligação para dar nome ou desconectar.</div>
   <div class="tools">
     <button id="zin" aria-label="Aproximar">+</button>
     <button id="zout" aria-label="Afastar">−</button>
@@ -220,7 +216,7 @@ h1 b{color:var(--pink2);font-weight:700}
 </style>
 <section id="sb" aria-label="Storyboard">
   <div id="sbvp"><div id="sbw"></div></div>
-  <div class="sbtop"><button class="back" id="sbBack">← Área de trabalho</button><h2>Storyboard <b>Polark</b></h2>
+  <div class="sbtop"><button class="back" id="sbBack">← Área de trabalho</button><h2>Storyboard <b>Polark</b> <span class="films">Films</span></h2>
     <button class="anb" id="anaBtn" hidden>Como os canais fazem</button><span class="sp"></span>
     <button class="back" id="szo" aria-label="Afastar">−</button><span class="zl" id="szl">80%</span><button class="back" id="szi" aria-label="Aproximar">+</button>
     <button class="back" id="sfit">Visão geral</button></div>

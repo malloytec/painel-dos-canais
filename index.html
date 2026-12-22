@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PainelStudio</title>
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>/* this gets exported as style.css and can be used for the default theming */
@@ -871,6 +872,7 @@ label{font-size:13px;color:var(--mu);display:grid;gap:4px}
 .acct .blk h3{margin:0 0 10px;font-size:15px}.acct .it{padding:8px 0;border-top:1px solid var(--line)}.acct .it .r{display:flex;align-items:center;gap:10px}
 .mform{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.mform input{flex:1 1 240px;min-height:42px;font-size:16px;padding:0 12px;border-radius:10px;border:1px solid var(--g3);background:var(--g2);color:var(--tx)}
 .mform select{min-height:42px;border-radius:10px;border:1px solid var(--g3);background:var(--g2);color:var(--tx);padding:0 10px}
+.films{color:#a855f7;font-weight:600}
 .navdot{width:18px;height:18px;display:grid;place-items:center;flex:none}.navdot i{width:9px;height:9px;border-radius:50%}
 .gemb{margin-top:26px}.gemb .vh{margin-bottom:12px}
 .gbtn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border-radius:12px;border:1px solid var(--g3);background:#fff;color:#1f1f1f;font:600 15px Inter,sans-serif;cursor:pointer}.gbtn:hover{background:#f3f3f3}.gbtn:disabled{opacity:.7}
@@ -1887,7 +1889,7 @@ function AccountPage({cl}){
    list?act.map(m=>h('div',{key:m.email,className:'it'},h('div',{className:'r'},h('b',null,m.email),h('span',{className:'sp'}),m.role==='owner'?h('span',{className:'tag y'},'administrador'):[h('span',{key:'d',className:'lnote'},'desde '+fmt(m.added_at)),h('button',{key:'b',className:'lk',onClick:()=>cl.removeMember(m.email).then(loadM).catch(e=>setMsg(e.message))},'Remover acesso')]))):h('p',null,'Carregando…'),
    gone&&gone.length>0&&h('div',{className:'gone'},h('h4',null,'Removidos'),gone.map(m=>h('div',{key:m.email,className:'it'},h('div',{className:'r'},h('span',null,m.email),h('span',{className:'sp'}),h('button',{className:'lk',onClick:()=>cl.unblock(m.email).then(loadM).catch(e=>setMsg(e.message))},'Liberar de novo')))))),
   h('section',{className:'blk'},h('h3',null,'Versões anteriores (backup automático)'),
-   h('div',{className:'chips'},['painel','golpini','polark'].map(k=>h('button',{key:k,'aria-pressed':hk===k,onClick:()=>setHk(k)},{painel:'Painel',golpini:'Family Golpini',polark:'Polark'}[k]))),
+   h('div',{className:'chips'},['painel','golpini','polark'].map(k=>h('button',{key:k,'aria-pressed':hk===k,onClick:()=>setHk(k)},{painel:'Painel',golpini:'Family Golpini',polark:'Polark Films'}[k]))),
    hist?(hist.length?hist.slice(0,15).map(v=>h('div',{key:v.version,className:'it'},h('div',{className:'r'},h('span',null,'Versão '+v.version+' · '+fmt(v.saved_at)),h('span',{className:'sp'}),h('button',{className:'lk',onClick:()=>cl.restore(hk,v.version).then(()=>setMsg('Versão '+v.version+' restaurada.')).catch(e=>setMsg(e.message))},'Restaurar')))):h('p',null,'Ainda não há versões anteriores.')):h('p',null,'Carregando…')));
 }
 // ---------- Laboratório (só o administrador) ----------
@@ -1984,7 +1986,7 @@ function LabPage({cl,S,upd}){
      h('button',{className:'pri',onClick:()=>approve(it,idx)},'Aprovar e mandar para o canal'),h('button',{onClick:()=>setIdea(it,idx,{estado:'descartada'}).catch(e=>setMsg(e.message))},'Descartar'))))))})));
 }
 
-const GPAGES={golpini:{src:'golpini.html',t:'Family Golpini'},polark:{src:'polark.html',t:'Polark'}};
+const GPAGES={golpini:{src:'golpini.html',t:'Family Golpini'},polark:{src:'polark.html',t:'Polark Films'}};
 function App(){
  const [gpSeen,setGpSeen]=useState({});
  const [theme,setTheme]=useState(()=>{try{return JSON.parse(localStorage.getItem('painel-tema'))||{id:'estudio'}}catch(e){return {id:'estudio'}}});
@@ -2017,7 +2019,7 @@ function App(){
  const count={personagens:S.chars.length,animais:ANIMAIS.length,objetos:S.objects.length,animacoes:S.anims.length};
  const side=h('nav',{className:'side'+(menu?' open':''),'aria-label':'Menu'},
   h('a',{className:'brand',href:'#geral'},h('span',{className:'logo'},h('svg',{viewBox:'0 0 24 24',width:13,height:13},h('path',{d:'M8 6l10 6-10 6z',style:{fill:'var(--on)'}}))),h('span',{className:'bt'},'PainelStudio')),
-  [NAV[0],{id:'laboratorio',l:'Laboratório',ic:'M9 3h6 M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3 M7.5 15h9'},...NAV.slice(1)].map((n,i)=>n.sec?[h('div',{key:'d'+i,className:'sdiv',role:'separator'}),h('div',{key:i,className:'sh'},n.sec)]:h('a',{key:n.id,className:'nav'+(cur===n.id?' on':''),href:'#'+n.id,title:n.l},n.tone?h('span',{className:'navdot'},h('i',{style:{background:n.tone}})):h(Icon,{d:n.ic}),h('span',{className:'nm'},n.l),count[n.id]!=null&&h('span',{className:'ct'},count[n.id]))),
+  [NAV[0],{id:'laboratorio',l:'Laboratório',ic:'M9 3h6 M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3 M7.5 15h9'},...NAV.slice(1)].map((n,i)=>n.sec?[h('div',{key:'d'+i,className:'sdiv',role:'separator'}),h('div',{key:i,className:'sh'},n.sec)]:h('a',{key:n.id,className:'nav'+(cur===n.id?' on':''),href:'#'+n.id,title:n.l},n.tone?h('span',{className:'navdot'},h('i',{style:{background:n.tone}})):h(Icon,{d:n.ic}),h('span',{className:'nm'},n.l,n.id==='polark'&&h('span',{className:'films'},' Films')),count[n.id]!=null&&h('span',{className:'ct'},count[n.id]))),
   admin?h(CloudChip,{cl,cur}):h('button',{className:'nav',onClick:()=>cl.signOut(),title:'Sair da conta'},h(Icon,{d:'M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3 M10 16l-4-4 4-4 M6 12h10'}),h('span',{className:'nm'},'Sair')),
   h('a',{className:'nav pal'+(cur==='aparencia'?' on':''),href:'#aparencia',title:'Aparência'},h(Icon,{d:'M12 3a9 9 0 1 0 0 18c1 0 1.6-.8 1.6-1.6 0-.9-.7-1.4-.7-2.2 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z M7.5 11.5h.01 M9.5 7.5h.01 M14.5 7.5h.01'}),h('span',{className:'nm'},'Aparência')),
   h('button',{className:'round',onClick:()=>setCol(!col),'aria-label':col?'Expandir menu':'Recolher menu',title:col?'Expandir menu':'Recolher menu','aria-expanded':!col},h(Icon,{d:'M14.5 7l-5 5 5 5'})));
