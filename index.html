@@ -836,6 +836,43 @@ label{font-size:13px;color:var(--mu);display:grid;gap:4px}
 @media(max-width:600px){.fmodal{height:calc(100% - 24px);margin-top:calc((100% - 24px)/-2)}}
 .tfield{display:grid;gap:6px}
 .stitle2{font:700 20px Inter;letter-spacing:-.01em;min-height:50px;padding:10px 14px}
+.arep{aspect-ratio:16/10;background:var(--g1);overflow:hidden}.arep img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.alc:hover .arep img{transform:scale(1.04)}
+.alc{text-decoration:none;color:inherit}.alc .lb p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lnkbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;min-height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--y);background:var(--y);color:var(--on);font-weight:700;font-size:14px}.lnkbtn:hover{filter:brightness(1.06)}
+@media(max-width:760px){.bar .back .sbl{display:none}.bar .tag{display:none}}.lnkbtn svg{width:18px;height:18px}
+.anode{width:250px;background:var(--g1);border:1px solid var(--g3);border-radius:16px;box-shadow:0 8px 24px -12px #0008;transition:border-color .15s,box-shadow .15s}
+.anode:hover{border-color:var(--y2)}.anode.sel{border-color:var(--y);box-shadow:0 0 0 3px color-mix(in srgb,var(--y) 30%,transparent)}
+.anode .aph{position:relative;height:150px;border-radius:15px 15px 0 0;overflow:hidden;background:var(--g2)}
+.anode .aph img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.anode .atag{position:absolute;left:8px;top:8px;padding:2px 9px;border-radius:999px;background:color-mix(in srgb,var(--bk) 80%,transparent);color:var(--tx);font-size:12px;font-weight:600}
+.anode .abd{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px}
+.anode .abd b{font:700 16px/1.25 Archivo,Inter,sans-serif}
+.anode .amd,.anode .afm{font-size:12px;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.anode .afm{color:var(--tx)}
+.anode .ach{display:flex;gap:4px;flex-wrap:wrap;min-height:20px;margin:5px 0 7px}.anode .ach i{font-style:normal;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--g2);color:var(--mu)}
+.anode .ach i.on{background:color-mix(in srgb,var(--y) 22%,var(--g1));color:var(--tx)}
+.anode .alink{display:flex;align-items:center;justify-content:center;min-height:38px;border-radius:10px;background:var(--y);color:var(--on);text-decoration:none;font-weight:700;font-size:14px}
+.anode .alink:hover{filter:brightness(1.08)}
+.side .cchip{margin-top:auto}.side .cchip+.pal{margin-top:0}
+.cchip{position:relative}.cchip .cdot2{width:8px;height:8px;border-radius:50%;margin-left:auto;flex:none;background:var(--dim)}
+.cchip.s-ok .cdot2{background:#22c55e}.cchip.s-saving .cdot2{background:var(--y)}.cchip.s-error .cdot2,.cchip.s-offline .cdot2{background:#ef4444}.cchip.s-readonly .cdot2{background:#60a5fa}
+.app.col .cchip .cdot2{position:absolute;right:10px;top:10px}
+.login{min-height:100vh;display:grid;place-items:center;padding:20px;background:var(--bk)}
+.lbox{width:min(400px,100%);display:flex;flex-direction:column;gap:14px;background:var(--g1);border:1px solid var(--line);border-radius:18px;padding:26px}
+.lbox .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);font-weight:700}
+.lbox h2{margin:4px 0 0;font:800 26px Archivo,Inter,sans-serif}
+.lbox label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--mu)}
+.lbox input{min-height:44px;font-size:16px;padding:0 12px;border-radius:10px;border:1px solid var(--g3);background:var(--g2);color:var(--tx)}
+.lbox input:focus{outline:2px solid var(--y);outline-offset:1px}
+.lbox .pri{min-height:46px;font-size:15px}
+.lrow{display:flex;gap:16px;flex-wrap:wrap}.lk{background:none;border:0;padding:0;color:var(--y);text-decoration:underline;font-size:14px;min-height:0;cursor:pointer}
+.lerr{margin:0;color:#ef4444;font-size:14px}.lok{margin:0;color:#22c55e;font-size:14px}.lnote{margin:0;color:var(--dim);font-size:13px}
+.acct .blk{background:var(--g1);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px}
+.acct .blk h3{margin:0 0 10px;font-size:15px}.acct .it{padding:8px 0;border-top:1px solid var(--line)}.acct .it .r{display:flex;align-items:center;gap:10px}
+.mform{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.mform input{flex:1 1 240px;min-height:42px;font-size:16px;padding:0 12px;border-radius:10px;border:1px solid var(--g3);background:var(--g2);color:var(--tx)}
+.mform select{min-height:42px;border-radius:10px;border:1px solid var(--g3);background:var(--g2);color:var(--tx);padding:0 10px}
+.gpwrap{flex:1;position:relative;background:var(--bk)}
+.gpframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+@media(min-width:761px){.gpbar{display:none}}
 </style>
 </head>
 <body>
@@ -843,6 +880,7 @@ label{font-size:13px;color:var(--mu);display:grid;gap:4px}
 <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
 <script src="https://unpkg.com/reactflow@11.11.4/dist/umd/index.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
 <script>
 {
 const h=React.createElement,{useState,useEffect,useMemo,useRef}=React;
@@ -1071,12 +1109,7 @@ const STUDIO=()=>({
   {id:'a1',n:'Rex',esp:'Cachorro',ch:'canal-1',desc:'Cachorro do Léo',w:'Assets/Animais/rex.blend',rig:'Pronto'},
   {id:'a2',n:'Baleia-azul',esp:'Baleia',ch:'canal-2',desc:'Para comparações de tamanho',w:'Assets/Animais/baleia.blend',rig:'Sem rig'},
   {id:'a3',n:'Corvo',esp:'Pássaro',ch:'canal-3',desc:'Aparece nas cenas de suspense',w:'Assets/Animais/corvo.blend',rig:'Em andamento'}],
- objects:[
-  {id:'o1',n:'Ônibus',cat:'Veículo',ch:'canal-1',w:'Assets/Props/onibus.blend',src:'https://kenney.nl/assets'},
-  {id:'o2',n:'Quarto simples',cat:'Cenário',ch:'canal-1',w:'Assets/Cenarios/quarto.blend',src:'Feito por mim'},
-  {id:'o3',n:'Planeta Terra',cat:'Prop',ch:'canal-2',w:'Assets/Espaco/terra.blend',src:'Feito por mim'},
-  {id:'o4',n:'Casa abandonada',cat:'Cenário',ch:'canal-3',w:'Assets/Terror/casa.blend',src:'https://sketchfab.com'},
-  {id:'o5',n:'Névoa volumétrica',cat:'Efeito',ch:'canal-3',w:'Assets/Terror/nevoa.blend',src:'Feito por mim'}],
+ objects:[],
  anims:[
   {id:'n1',n:'Corrida desesperada',alvo:'Léo',tipo:'Correr',fr:'48',w:'Anim/leo_corre.blend',src:'Feito por mim'},
   {id:'n2',n:'Idle respirando',alvo:'Léo',tipo:'Idle',fr:'60',w:'Anim/leo_idle.blend',src:'Feito por mim'},
@@ -1085,7 +1118,7 @@ const STUDIO=()=>({
   {id:'n5',n:'Voo do corvo',alvo:'Corvo',tipo:'Voar',fr:'32',w:'Anim/corvo_voo.blend',src:'https://quaternius.com'}]
 });
 const LOG=(s,txt)=>{s.log=[{t:Date.now(),txt}].concat(s.log||[]).slice(0,40)};
-const ensure=s=>{const d=STUDIO();if(!Array.isArray(s.log)){const n=Date.now();s.log=[{t:n-18*60000,txt:'“Primeiro dia no emprego” foi para Blender · Histórias Stickman'},{t:n-2*3600000,txt:'Nova história: Stickman perde o ônibus'},{t:n-5*3600000,txt:'Imagem adicionada ao fluxo de Histórias Stickman'},{t:n-26*3600000,txt:'“Quanto pesa uma nuvem?” foi publicado · Curiosidades 3D'}]}['stories','chars','animals','objects','anims'].forEach(k=>{if(!Array.isArray(s[k]))s[k]=d[k]});return s};
+const ensure=s=>{const d=STUDIO();if(!Array.isArray(s.log)){const n=Date.now();s.log=[{t:n-18*60000,txt:'“Primeiro dia no emprego” foi para Blender · Histórias Stickman'},{t:n-2*3600000,txt:'Nova história: Stickman perde o ônibus'},{t:n-5*3600000,txt:'Imagem adicionada ao fluxo de Histórias Stickman'},{t:n-26*3600000,txt:'“Quanto pesa uma nuvem?” foi publicado · Curiosidades 3D'}]}['stories','chars','animals','objects','anims'].forEach(k=>{if(!Array.isArray(s[k]))s[k]=d[k]});if(!s.objClean){s.objects=s.objects.filter(o=>!['o1','o2','o3','o4','o5'].includes(o.id));s.objClean=1}return s};
 const chName=(S,id)=>(S.channels.find(c=>c.id===id)||{}).name||'Todos os canais';
 const chTone=(S,id)=>TONES[(S.channels.find(c=>c.id===id)||{}).tone]||'var(--g4)';
 
@@ -1103,6 +1136,8 @@ const SBIC='M3 5h8v6H3z M13 5h8v6h-8z M3 13h8v6H3z M13 13h8v6h-8z';
 const NAV=[
  {id:'geral',l:'Visão geral',ic:IC.home},
  {id:'canais',l:'Canais',ic:'M4 6h11v12H4z M15 10l5-3v10l-5-3'},
+ {id:'golpini',l:'Family Golpini',ic:'M9 7.5a2.5 2.5 0 1 0 .01 0 M16.5 8.5a2 2 0 1 0 .01 0 M4 19c.6-3.2 2.6-5 5-5s4.4 1.8 5 5 M14.5 14.3c.6-.2 1.3-.3 2-.3 2 0 3.6 1.5 4 4'},
+ {id:'polark',l:'Polark',ic:'M4.5 7.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0 M14.5 7.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0 M12 7c-4.4 0-7.5 3.1-7.5 7 0 3.6 3.3 6 7.5 6s7.5-2.4 7.5-6c0-3.9-3.1-7-7.5-7z M9.5 12.5h.01 M14.5 12.5h.01 M10.6 15.6c.3.5.8.8 1.4.8s1.1-.3 1.4-.8'},
  {sec:'Biblioteca'},
  {id:'personagens',l:'Personagens',ic:LIBS.personagens.ic},
  {id:'animais',l:'Animais',ic:LIBS.animais.ic},
@@ -1114,6 +1149,72 @@ function Thumb({img,ic,tone,ratio}){
 }
 function ImgPick({label,onPick}){return h('label',{className:'pick'},label||'Escolher imagem',h('input',{type:'file',accept:'image/*',onChange:async e=>{const f=e.target.files[0];if(f){try{onPick((await toImg(f)).src)}catch(x){}}e.target.value=''}}))}
 
+const ANIMAIS=[["5ffcabde","Pastor-alemão","German Shepherd 3D Dog Model","RetroStyle Games","casa","FBX, Unity, Unreal",true,true,"2.272 triângulos","Fab","https://www.fab.com/pt-br/listings/5ffcabde-3356-4d75-b98e-580825f15e47"],["01a64d14","Vaca","Low Poly Cow, Holstein","RetroStyle Games","casa","FBX, Unity, Unreal",true,true,"","Fab","https://www.fab.com/pt-br/listings/01a64d14-45b2-461c-ad7e-f35f8199406c"],["b5fda9d9","Macaco claro","Monkey_B1","Animated3D","selva","Blender, FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/b5fda9d9-184d-4a58-bb6f-68c94c54e846"],["789189cd","Macaco branco","Monkey_B2","Animated3D","selva","Blender, FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/789189cd-1a61-47c1-bb54-71443a8cbf4a"],["04dd168f","Macaco preto","Monkey_B3","Animated3D","selva","Blender, FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/04dd168f-405d-428d-b2ee-3678fcf34358"],["21c8cdb5","Elefante","Elephant","Irena Aidlin Moonin","selva","Blender",true,true,"7.307 faces","BlendKit","https://www.blendkit.com/asset-gallery-detail/21c8cdb5-02f0-4f7a-8a9c-bd4cd41a68c1/"],["b746b5fd","Orca","Orca 4","5puj47980xk","mar","Blender, FBX, GLB",true,true,"","Fab","https://www.fab.com/pt-br/listings/b746b5fd-21b6-4ace-9ec2-497b8aba1b5c"],["667457ea","Mosassauro","Mosasaurus Theme Park Statue","Enterables","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/667457ea-6d1b-4e65-a4b6-64ecf06f35b7"],["42819c50","Plesiossauro de parque","Plesiosaurus Theme Park Statue","Enterables","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/42819c50-b8a7-4114-bf03-91413ff06940"],["21cd62fa","Corvo","Game ready crow","Charlie catling","aves","Blender, FBX",null,true,"","Fab","https://www.fab.com/pt-br/listings/21cd62fa-246d-41e6-a94f-55b8a8d962c7"],["1d9ee8e6","Pinguim","Penguin","M X","aves","Blender",null,null,"3.264 faces","BlendKit","https://www.blendkit.com/asset-gallery-detail/1d9ee8e6-2cf6-4a1b-a77d-b1d601723142/"],["93465ea6","T-Rex de parque","Tyrannosaurus Rex Theme Park Statue","Enterables","carn","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/93465ea6-43ff-4f4e-ba1d-87a0d4523e87"],["d154c41d","T-Rex de âmbar","Amber T-Rex, sculpture","PTM-MODELS","carn","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/d154c41d-342e-418e-a8a8-e4e81da8c89f"],["3159af06","Espinossauro de parque","Spinosaurus Theme Park Statue","Enterables","carn","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/3159af06-6ffd-4049-a05f-32dc7d25e36c"],["5d5fa3d3","Velociraptor","PBR Velociraptor (Animated)","Ferocious Industries","carn","FBX",null,true,"15.144 triângulos","Fab","https://www.fab.com/pt-br/listings/5d5fa3d3-4459-4677-be46-c686f733908c"],["ef3f5fb5","Carnotauro","Basic Carnotaurus Model","Stompy Circles","carn","Blender",null,true,"","Fab","https://www.fab.com/pt-br/listings/ef3f5fb5-1d3b-4d24-a17e-326e121eab2d"],["69ac72dc","Baurusuchus","Animated Baurusuchus","Anees Animates","carn","FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/69ac72dc-187f-4db7-ad99-c524023113b6"],["cd19e95d","Dino de crista","dinosaur jurassic creature, scan","ScanForge","carn","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/cd19e95d-21d3-4a9d-a3eb-5c6d0667640c"],["eb61af30","Argentinossauro","Animated Argentinosaurus","Anees Animates","herb","FBX",null,true,"","Fab","https://www.fab.com/pt-br/listings/eb61af30-86a7-4fc7-9186-d05454558b8b"],["b8168028","Estegossauro","PBR Stegasaurus (Animated)","Ferocious Industries","herb","FBX",null,true,"19.839 triângulos","Fab","https://www.fab.com/pt-br/listings/b8168028-5a5a-4775-823f-f65db06a5f9f"],["de1b8487","Sauropelta","Animated Sauropelta","Anees Animates","herb","FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/de1b8487-8dbd-4105-80be-79bd64a3905e"],["17e0841e","Paquicefalossauro","PBR Pachycephalasaurus (Animated)","Ferocious Industries","herb","FBX",null,true,"24.180 triângulos","Fab","https://www.fab.com/pt-br/listings/17e0841e-f1d6-4e26-8dd0-1024cfe1d661"],["a8405164","Dino de pedra","Hand Carved Stone Dinosaur Statue","Museum Scan","herb","GLB, OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/a8405164-d784-4c3c-b6f7-16681e9d2e1b"],["225e7394","Crânio 1","Animal Skull","Quixel Megascans","osso","FBX, GLTF",null,null,"","Fab","https://www.fab.com/pt-br/listings/225e7394-b7e5-4558-9fbc-5f27491e829e"],["9d015984","Crânio 2","Animal Skull","Quixel Megascans","osso","FBX, GLTF",null,null,"","Fab","https://www.fab.com/pt-br/listings/9d015984-3816-4289-b4c2-3680892a4aaf"],["b9b11113","Crânio com chifre","Animal Skull","Quixel Megascans","osso","FBX, GLTF",null,null,"","Fab","https://www.fab.com/pt-br/listings/b9b11113-4a79-44cb-922c-0eccd48b0135"],["1052db15","Siri-azul","","Kirene","mar","Blender, FBX, GLB",true,true,"","Fab","https://www.fab.com/pt-br/listings/1052db15-4f9a-4015-b5db-7af049ef688e"],["b99b6056","Peixe prateado","","Oliver Cooke","mar","Blender",true,true,"","Fab","https://www.fab.com/pt-br/listings/b99b6056-f756-4e3d-891b-3d6f9867d3ba"],["97668cf2","Tubarão-pijama","","Nyi Nyi Tun","mar","Blender",true,true,"","Fab","https://www.fab.com/pt-br/listings/97668cf2-0348-4ba4-9282-03607e08dd66"],["37bcd358","Guppy","","Nestaeric","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/37bcd358-f742-4c60-bed1-7c3602a20d59"],["a5d05a39","Peixe-palhaço","","Denys Almaral","mar","FBX",null,true,"","Fab","https://www.fab.com/pt-br/listings/a5d05a39-27be-436d-8e7d-e27687959817"],["585518c0","Lesma-do-mar","","Nestaeric","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/585518c0-414f-45b3-9752-c941e2b3f24b"],["15a15d83","Cavalo-marinho azul","","Karolina Renkiewicz","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/15a15d83-737b-4361-8ff9-a215c83a5607"],["b3e9b46a","Cavalo-marinho rosa","","Solcito3d","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/b3e9b46a-783e-46da-bbd8-dd3af2b7dd91"],["6b300cce","Tubarão","","Agher","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/6b300cce-72fc-4951-a4c2-38057920e805"],["d8e663fb","Cachalote","","5puj47980xk","mar","Blender, FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/d8e663fb-1407-4997-9124-28a461792ab4"],["eec75faa","Peixe realista","","MEA AQUA","mar","Blender, FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/eec75faa-2938-41fc-b6a3-21f9944a38e8"],["2dbada2d","Bluegill","","AndyToss","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/2dbada2d-f74a-4e91-833d-0376ed321899"],["aeffa367","Água-viva","","Solcito3d","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/aeffa367-731f-4596-aefb-b8195ab17985"],["e6d7b903","Peixe escuro","","Kultasusi","mar","FBX",true,null,"","Fab","https://www.fab.com/pt-br/listings/e6d7b903-fdea-4ce6-9d60-6ec09baaf78d"],["cacf7de3","Peixe azul","","Moisi","mar","Blender",null,null,"","Fab","https://www.fab.com/pt-br/listings/cacf7de3-6b73-4991-8c5d-e67555795f07"],["998803b0","Golfinho-de-irrawaddy","","Rzyas","mar","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/998803b0-6058-4fc6-a2fb-25bc9bdb34d7"],["3c7c618d","Concha junonia","","CyberFox Agency","mar","Blender",null,null,"","Fab","https://www.fab.com/pt-br/listings/3c7c618d-0c4a-4f4d-98cf-d787dc48b130"],["d0e9ce8d","Felino híbrido claro","","Animated3D","selva","Blender, FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/d0e9ce8d-bdb9-412f-9740-6f528f56a2c1"],["3506d61b","Felino híbrido escuro","","Animated3D","selva","Blender, FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/3506d61b-1f96-4ca3-8fae-dea2ceee0ea5"],["0ecddf15","Lobo","","LucySail","selva","Blender, FBX, GLB, OBJ",true,true,"","Fab","https://www.fab.com/pt-br/listings/0ecddf15-aa7e-4211-a50b-c1c8ab8ac37d"],["147b1ed2","Girafa","","Oliver Cooke","selva","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/147b1ed2-7979-4528-bea6-feb6596a9898"],["776501fb","Cervo","","Aeternum-Mors","selva","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/776501fb-5713-41f9-8713-87a226a2dddb"],["4f3dcbe6","Coelho orelhudo","","likelygreenart","selva","OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/4f3dcbe6-b06b-41d3-8453-91604bad771e"],["ae91c5fc","Rato colorido","","StudioOchi","selva","Blender",null,null,"","Fab","https://www.fab.com/pt-br/listings/ae91c5fc-bb38-418e-9a9b-18f591250013"],["41a8352b","Pisco-de-peito-ruivo","","Nestaeric","aves","Blender, FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/41a8352b-d3cf-49bc-9364-8e8862ac1998"],["d1156707","Pombo realista","","Nyi Nyi Tun","aves","Blender",null,null,"","Fab","https://www.fab.com/pt-br/listings/d1156707-573d-42cb-ac12-2702f06284f3"],["9e88ac57","Pombo low poly","","StudioOchi","aves","Blender",null,null,"","Fab","https://www.fab.com/pt-br/listings/9e88ac57-62de-43e5-bbe1-e4ec98e1e272"],["ba2b207a","Arara","","argmyburrito","aves","GLB",null,null,"","Fab","https://www.fab.com/pt-br/listings/ba2b207a-6d1d-4a9a-90b2-b2572cb49ec4"],["55f52112","Pinguim-saltador","","dcutes","aves","OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/55f52112-f470-4d31-9fe6-edda4172899c"],["55e6d669","Pato branco","","iblrn","aves","Blender, FBX, OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/55e6d669-0815-4c07-8e85-1d4d0116d54c"],["c21cf5e3","Ganso","","Oliver Cooke","aves","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/c21cf5e3-cdb9-4743-b6fe-78e76748c8ec"],["8be99cf9","T-Rex realista","","Sindre","carn","Blender",true,true,"","Fab","https://www.fab.com/pt-br/listings/8be99cf9-04b4-4a51-b03c-9fd1d4e0fae9"],["a6c062a2","Behemoth mamute","","Anees Animates","herb","FBX",null,true,"","Fab","https://www.fab.com/pt-br/listings/a6c062a2-61c4-4695-9bec-5339b2060462"],["8b2f9b5e","Brontossauro","","Oliver Cooke","herb","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/8b2f9b5e-bdff-4ce8-bef6-e16dce95829b"],["bd75ac28","Família velociraptor","","diasz13","carn","Blender, FBX, GLB, OBJ",true,true,"","Fab","https://www.fab.com/pt-br/listings/bd75ac28-07d5-4c0c-b10b-6efa88e0e0d0"],["b81d4231","Amonite fóssil","","MaritimeArchaeology","herb","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/b81d4231-d480-4ee9-ba46-9e380c45eb34"],["b26ca1e1","Dente de mamute","","Olof Moleman","herb","OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/b26ca1e1-157a-4206-93f9-eb02218e42d7"],["40eabf60","Formiga","","BeshMesh","rept","Blender, FBX, OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/40eabf60-5e50-4c6a-aba5-c336f9b5d9ca"],["4d399e88","Joaninha","","Solcito3d","rept","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/4d399e88-e7d0-4b4b-9d07-da2b90cbda55"],["020683e7","Aranha-golias","","MVIS","rept","Blender, GLB",null,null,"","Fab","https://www.fab.com/pt-br/listings/020683e7-faae-438e-b411-50e2b53f615d"],["206950da","Tarântula","","speedtwo2","rept","Blender, FBX, OBJ",true,null,"","Fab","https://www.fab.com/pt-br/listings/206950da-d452-4180-a3e0-a58a05f77c1d"],["2b446c08","Larva gorda","","SR Studios Kerala","rept","FBX",null,true,"","Fab","https://www.fab.com/pt-br/listings/2b446c08-109c-41c6-bdb2-6e34b0d4b0db"],["17b26c7f","Perereca","","MD Umair Khan","rept","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/17b26c7f-1bdc-4616-997c-c860bbc842bb"],["bfae468c","Lagartixa","","SR Studios Kerala","rept","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/bfae468c-5e35-49a3-b258-38feb5a94957"],["a608dcdd","Dragão-barbudo","","DokiDerg","rept","Blender, FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/a608dcdd-df48-47e2-b3e2-c577d1764823"],["6ea94b5d","Crânio de lobo","","ProngeR","osso","GLB, OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/6ea94b5d-eb2d-4a71-8ca0-2f19bb07bccd"],["6ad79bb7","Crânio de cervo","","Quixel Megascans","osso","FBX, GLB",null,null,"","Fab","https://www.fab.com/pt-br/listings/6ad79bb7-debd-4b47-b5e2-be7f0d104b63"],["f6e8dfac","Crânio de vaca","","Quixel Megascans","osso","FBX, GLB",null,null,"","Fab","https://www.fab.com/pt-br/listings/f6e8dfac-b348-4918-b658-f73421cbd85c"],["1e0fe4e2","Crânio de impala","","Quixel Megascans","osso","FBX, GLB",null,null,"","Fab","https://www.fab.com/pt-br/listings/1e0fe4e2-276d-43c6-b799-6b9c8dd640ba"],["f161590e","Crânio de cabra","","70 Water","osso","OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/f161590e-72ed-46ed-b7e9-3a27131b778f"],["a8b64428","Mandíbula de javali","","DUOTON","osso","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/a8b64428-a862-4402-a3b2-49ca78905ffb"],["9d945eb1","Esqueleto de alce","","zhudaoxuan Studio","osso","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/9d945eb1-89af-49e8-957e-e71e627f2963"],["9b706624","Corgi","","Helen fox","casa","GLB",null,null,"","Fab","https://www.fab.com/pt-br/listings/9b706624-204d-4836-8619-aa3f0ee00f13"],["d63066aa","Cachorro","","Helen fox","casa","GLB, OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/d63066aa-6b97-4daf-b9a8-a29284cffb88"],["ed891796","Gato base","","Helen fox","casa","GLB, OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/ed891796-767f-4f52-a564-56c5931e024f"],["e883b476","Gato low poly","","LucySail","casa","Blender, FBX, GLB, OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/e883b476-660a-43f3-99e8-11cfddb5cfa4"],["37639e52","Ovelha","","IlkesOrbit","casa","Blender, FBX, GLB, OBJ",null,null,"","Fab","https://www.fab.com/pt-br/listings/37639e52-007c-4c38-94ef-f462cb934782"],["f59ac535","Cavalo low poly","","LucySail","casa","Blender, FBX, GLB, OBJ",true,true,"","Fab","https://www.fab.com/pt-br/listings/f59ac535-4432-4a38-802e-d951d3806456"],["0c8f3917","Animais: tigre, cavalo, cervo","","ithappy","kits","Blender, FBX, GLB, OBJ, Unity, Unreal",true,null,"","Fab","https://www.fab.com/pt-br/listings/0c8f3917-2461-4775-a853-b995bb93bac5"],["ac1c938d","Elefante, girafa e hipopótamo","","Vyas","kits","FBX",null,null,"","Fab","https://www.fab.com/pt-br/listings/ac1c938d-dc2d-45dc-9708-6552afa24dc5"],["2b526bba","8 animais low poly","","PolyOne Studio","kits","Blender, FBX, OBJ, Unity",null,null,"","Fab","https://www.fab.com/pt-br/listings/2b526bba-9e78-45ff-b84f-99aad079343f"],["3523d9e8","Estátua elefante e rino","","Eddie Mauro","selva","Blender, FBX, GLB",null,null,"","Fab","https://www.fab.com/pt-br/listings/3523d9e8-fe97-4d62-b5d0-1d676b1e272f"],["ec826597","Diabolus Rex","Diabolus Rex","Anees Animates","fant","FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/ec826597-f73b-4db5-a068-ffb54d43dce6"],["44b4bfc8","Lagarto cinza","Lizard Creature (Rigged)","Eliška Pantůčková","fant","Blender",true,null,"","BlendKit","https://www.blendkit.com/asset-gallery-detail/44b4bfc8-24e7-48ae-a150-58740a9d1965/"],["4efe7e61","Lagarto azul","Lizard Creature (Rigged)","Eliška Pantůčková","fant","Blender",true,null,"","BlendKit","https://www.blendkit.com/asset-gallery-detail/4efe7e61-6c2b-4ada-967b-1e0a888d0927/"],["035837cc","Mutadon","Animated Mutadon","Anees Animates","fant","FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/035837cc-d5c2-49f7-88c4-adb3f7e9a801"],["c2c18fbc","Cocatriz","","Marko J","fant","Blender, FBX, OBJ",true,true,"","Fab","https://www.fab.com/pt-br/listings/c2c18fbc-48f8-41dc-8817-27bd6a6c9d74"],["6a63af70","Dupla de dragões","","KasitStudio","fant","Blender, FBX",true,true,"","Fab","https://www.fab.com/pt-br/listings/6a63af70-d88d-443c-8300-b09e4996d0f4"],["4af98b46","Dragão sakura","","DZTFIX KATSU","fant","Blender, FBX, Unreal",true,true,"","Fab","https://www.fab.com/pt-br/listings/4af98b46-6e54-4d22-93dc-0404cc4dc2d2"]].map(([id,nome,modelo,autor,grupo,formatos,rig,anim,obs,fonte,url])=>({id,nome,modelo,autor,grupo,formatos,rig,anim,obs,fonte,url}));
+const PASTAS={selva:'Mamíferos selvagens',casa:'Casa e fazenda',mar:'Vida marinha',aves:'Aves',rept:'Répteis e insetos',carn:'Dinossauros carnívoros',herb:'Herbívoros e pré-história',osso:'Ossos e crânios',fant:'Fantasia e criaturas',kits:'Kits de animais'};
+const aniImg=id=>'animais/'+id+'.jpg';
+const AREP={"selva": "0ecddf15", "casa": "9b706624", "mar": "a5d05a39", "aves": "41a8352b", "rept": "17b26c7f", "carn": "93465ea6", "herb": "b8168028", "osso": "6ea94b5d", "fant": "ec826597", "kits": "ac1c938d"};
+function AnimalsHome({S}){
+ const [q,setQ]=useState('');
+ const qq=q.trim().toLowerCase();
+ const found=qq?ANIMAIS.filter(a=>(a.nome+' '+a.modelo+' '+a.autor+' '+PASTAS[a.grupo]).toLowerCase().includes(qq)):[];
+ const flows=S.aniFlow||{};
+ return h('div',{className:'view'},
+  h('div',{className:'vh'},h('div',null,h('h2',null,'Animais'),h('p',null,ANIMAIS.length+' modelos em '+Object.keys(PASTAS).length+' espécies · clique numa espécie para abrir o fluxo'))),
+  h('div',{className:'tools'},h('div',{className:'chips'}),h('div',{className:'tr'},h('input',{type:'search',placeholder:'Buscar animal, modelo ou autor…',value:q,onChange:e=>setQ(e.target.value),'aria-label':'Buscar animal'}))),
+  qq?(found.length?h('div',{className:'cards'},found.map(a=>h('a',{key:a.id,className:'lc alc',href:'#animais-'+a.grupo+'~'+a.id},
+     h('div',{className:'thumb',style:{aspectRatio:'4/3'}},h('img',{src:aniImg(a.id),alt:'',loading:'lazy'})),
+     h('div',{className:'lb'},h('div',{className:'lr'},h('b',null,a.nome)),h('div',{className:'lr'},h('span',{className:'tag y'},PASTAS[a.grupo]),a.anim&&h('span',{className:'tag'},'Animado')),h('p',null,a.modelo))))):h('div',{className:'empty big'},'Nenhum animal com “'+q+'”.'))
+  :h('div',{className:'cards'},Object.keys(PASTAS).map(g=>{const L=ANIMAIS.filter(a=>a.grupo===g),an=L.filter(a=>a.anim).length,f=flows[g],lig=f&&f.edges?f.edges.length:0;
+    return h('a',{key:g,className:'lc alc',href:'#animais-'+g},
+     h('div',{className:'arep'},h('img',{src:aniImg(AREP[g]||L[0].id),alt:'',loading:'lazy'})),
+     h('div',{className:'lb'},h('div',{className:'lr'},h('b',null,PASTAS[g])),
+      h('div',{className:'lr'},h('span',{className:'tag y'},L.length+(L.length===1?' animal':' animais')),an>0&&h('span',{className:'tag'},an+' animado'+(an>1?'s':'')),lig>0&&h('span',{className:'tag'},lig+' ligaç'+(lig>1?'ões':'ão'))),
+      h('p',null,L.slice(0,4).map(a=>a.nome).join(', ')+(L.length>4?'…':''))))})));
+}
+function AniNode({data,selected}){
+ const a=data.a;
+ return h('div',{className:'anode'+(selected?' sel':'')},hs(),
+  h('div',{className:'aph'},h('img',{src:aniImg(a.id),alt:a.nome,draggable:false}),h('span',{className:'atag'},a.fonte)),
+  h('div',{className:'abd'},h('b',null,data.nome||a.nome),h('div',{className:'amd'},a.modelo),h('div',{className:'afm'},a.formatos),
+   h('div',{className:'ach'},a.anim&&h('i',{className:'on'},'Animado'),!a.anim&&a.rig&&h('i',{className:'on'},'Com rig'),data.nota&&h('i',null,'Nota')),
+   h('a',{className:'alink nodrag',href:a.url,target:'_blank',rel:'noopener',onClick:e=>e.stopPropagation()},'Abrir na '+a.fonte+' ↗')));
+}
+const aniTypes={ani:AniNode};
+const aniPos=(L,i)=>({x:(i%4)*290,y:Math.floor(i/4)*350});
+function AnimalFlow({g,S,upd,focus}){
+ const L=ANIMAIS.filter(a=>a.grupo===g);
+ const F=(S.aniFlow&&S.aniFlow[g])||{pos:{},edges:[],nomes:{},notas:{}};
+ const [open,setOpen]=useState(null);
+ const setF=fn=>upd(s=>{s.aniFlow=s.aniFlow||{};const f=s.aniFlow[g]=s.aniFlow[g]||{pos:{},edges:[],nomes:{},notas:{}};f.nomes=f.nomes||{};f.notas=f.notas||{};fn(f)});
+ const build=()=>L.map((a,i)=>({id:a.id,type:'ani',position:F.pos[a.id]||aniPos(L,i),selected:focus===a.id,data:{a,nome:(F.nomes||{})[a.id],nota:(F.notas||{})[a.id]}}));
+ const [nodes,setNodes]=useState(build);
+ useEffect(()=>{setNodes(ns=>ns.map(n=>{const p=F.pos[n.id]||aniPos(L,L.findIndex(a=>a.id===n.id));return Object.assign({},n,{position:n.dragging?n.position:p,data:Object.assign({},n.data,{nome:(F.nomes||{})[n.id],nota:(F.notas||{})[n.id]})})}))},[F]);
+ const edges=useMemo(()=>F.edges.map(e=>Object.assign({},edgeStyle,e)),[F]);
+ const a=open&&L.find(x=>x.id===open);
+ const fitOpts=focus?{nodes:[{id:focus}],padding:1.2,maxZoom:1}:{padding:.15};
+ return h('div',{className:'canvas'},
+  h(Flow,{nodes,edges,nodeTypes:aniTypes,fitView:true,fitViewOptions:fitOpts,minZoom:.15,
+   onNodesChange:ch=>setNodes(ns=>applyNodeChanges(ch,ns)),
+   onNodeDragStop:(e,n,all)=>setF(f=>{(all&&all.length?all:[n]).forEach(x=>{f.pos[x.id]={x:Math.round(x.position.x),y:Math.round(x.position.y)}})}),
+   onEdgesChange:ch=>setF(f=>{f.edges=applyEdgeChanges(ch,f.edges)}),
+   onConnect:p=>setF(f=>{f.edges=addEdge(Object.assign({},p,{id:'e'+Date.now()}),f.edges)}),
+   onNodeClick:(e,n)=>setOpen(n.id),onPaneClick:()=>setOpen(null)},
+   h(Background,{color:'var(--g2)',gap:24,size:1.2})),
+  h('div',{className:'hint'},'Arraste os cards · puxe as bolinhas para ligar um animal a outro · clique num card para ver detalhes e anotar · Delete apaga a ligação selecionada'),
+  a&&h(FlowModal,{key:a.id,id:a.id,onClose:()=>setOpen(null)},close=>h('aside',{className:'drawer'},
+   h('div',{className:'dh'},h('div',{style:{flex:1}},h('span',{className:'kind'},PASTAS[g]),h('h2',null,(F.nomes||{})[a.id]||a.nome)),h('button',{className:'ic',onClick:close,'aria-label':'Fechar'},'✕')),
+   h('div',{className:'db'},
+    h('img',{className:'prev',src:aniImg(a.id),alt:a.nome}),
+    h('form',{className:'form',key:a.id,onSubmit:e=>{e.preventDefault();const el=e.target.elements,nm=el.nome.value.trim(),nt=el.nota.value.trim();setF(f=>{if(nm&&nm!==a.nome)f.nomes[a.id]=nm;else delete f.nomes[a.id];if(nt)f.notas[a.id]=nt;else delete f.notas[a.id]});close()}},
+     h('label',null,'Nome no seu projeto',h('input',{name:'nome',defaultValue:(F.nomes||{})[a.id]||a.nome})),
+     h('label',null,'Anotações',h('textarea',{name:'nota',defaultValue:(F.notas||{})[a.id]||'',placeholder:'ex.: usar na cena 2, trocar textura…',style:{minHeight:80}})),
+     h('button',{className:'pri',type:'submit'},'Salvar')),
+    h('div',{className:'blk'},h('h3',null,'Modelo'),
+     [['Modelo',a.modelo],['Autor',a.autor],['Formatos',a.formatos],['Detalhes',a.obs],['Movimento',a.anim?'Animado':a.rig?'Com rig':'Estático'],['Fonte',a.fonte]].filter(x=>x[1]).map(([k,v])=>h('div',{key:k,className:'it'},h('div',{className:'r'},h('span',{style:{color:'var(--mu)'}},k),h('span',{className:'sp'}),h('b',null,v))))),
+    h('a',{className:'pri lnkbtn',href:a.url,target:'_blank',rel:'noopener'},'Abrir na '+a.fonte+' ↗'),
+    F.edges.some(e=>e.source===a.id||e.target===a.id)&&h('button',{className:'danger',onClick:()=>{setF(f=>{f.edges=f.edges.filter(e=>e.source!==a.id&&e.target!==a.id)});close()}},'Desligar este animal'),
+    h('button',{onClick:()=>{setF(f=>{delete f.pos[a.id]});close()}},'Voltar o card para o lugar')))));
+}
 function Library({S,upd,lib}){
  const L=LIBS[lib],list=S[L.key];
  const [q,setQ]=useState(''),[tab,setTab]=useState('Todos'),[chf,setChf]=useState('Todos'),[ed,setEd]=useState(null);
@@ -1572,12 +1673,197 @@ function Canvas({c,S,set,nodes,edges,open,setOpen,delCh,sum,setSum}){
   sum&&!node&&h(Summary,{c,S,close:()=>setSum(false)}),
   node&&h(FlowModal,{key:node.id,id:node.id,onClose:()=>setOpen(null)},close=>h(Drawer,{c,node,set,close,delCh})));
 }
+// ---------- banco de dados (Supabase) ----------
+// Chave "publishable": é pública por natureza; quem protege os dados são as regras RLS do banco.
+const CLOUD={url:'https://tendyzagozwddtpktmid.supabase.co',key:'sb_publishable_B5n9aR-yuc1rOHZ2vlxsCA_kcbUdJYw'};
+const IFR_KEYS={golpini:'golpini-v2',polark:'polark-animais-v1'};
+const CERR=e=>{const m=(e&&(e.message||e.error_description||e.msg))||String(e||'');
+ if(/Invalid login credentials/i.test(m))return 'E-mail ou senha incorretos.';
+ if(/Email not confirmed/i.test(m))return 'Confirme seu e-mail pelo link que enviamos antes de entrar.';
+ if(/permissão para criar conta|Database error saving new user/i.test(m))return 'Este e-mail não tem permissão para criar conta no painel. Peça ao dono do estúdio para liberar.';
+ if(/User already registered/i.test(m))return 'Já existe uma conta com este e-mail. Use Entrar.';
+ if(/Password should be|weak/i.test(m))return 'Senha fraca: use pelo menos 10 caracteres, com letras e números.';
+ if(/rate limit|too many/i.test(m))return 'Muitas tentativas. Espere um pouco e tente de novo.';
+ if(/Failed to fetch|NetworkError|Load failed/i.test(m))return 'Sem conexão com o banco de dados.';
+ return m||'Algo deu errado.'};
+let SB=null;
+const sbClient=()=>{if(SB)return SB;if(!window.supabase||!window.supabase.createClient)return null;
+ try{SB=window.supabase.createClient(CLOUD.url,CLOUD.key,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storageKey:'painel-auth'}})}catch(e){SB=null}return SB};
+const reachable=async()=>{try{const c=new AbortController(),t=setTimeout(()=>c.abort(),6000);const r=await fetch(CLOUD.url+'/auth/v1/health',{headers:{apikey:CLOUD.key},signal:c.signal});clearTimeout(t);return r.ok}catch(e){return false}};
+const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,v);return true}catch(e){return false}};
+
+function useCloud(S,setS){
+ const [phase,setPhase]=useState('checking'); // checking | login | recovery | ready | local
+ const [st,setSt]=useState({status:'',msg:''});   // status: ok | saving | error | offline | readonly
+ const [me,setMe]=useState(null),[ws,setWs]=useState(null),[ifr,setIfr]=useState({golpini:0,polark:0});
+ const R=useRef({ver:{},last:{},timers:{},busy:{},again:{},ws:null,role:null,applying:false,chan:null}).current;
+ const say=(status,msg)=>setSt({status,msg:msg||''});
+
+ const fetchDoc=async key=>{const {data,error}=await SB.from('documents').select('data,version').eq('workspace_id',R.ws).eq('key',key).maybeSingle();if(error)throw error;return data};
+ const applyRemote=(key,doc)=>{
+  R.ver[key]=doc.version;const json=JSON.stringify(doc.data);R.last[key]=json;
+  if(key==='painel'){if(doc.data&&doc.data.channels){R.applying=true;setS(ensure(structuredClone(doc.data)))}}
+  else{lsSet(IFR_KEYS[key],json);setIfr(o=>Object.assign({},o,{[key]:(o[key]||0)+1}))}
+ };
+ const save=async(key,value)=>{
+  if(!SB||!R.ws||R.role==='viewer')return;
+  const json=JSON.stringify(value);if(json===R.last[key])return;
+  if(R.busy[key]){R.again[key]=value;return}
+  R.busy[key]=true;say('saving');
+  try{
+   for(let tries=0;tries<3;tries++){
+    const v=R.ver[key];
+    if(v==null){const {data,error}=await SB.from('documents').insert({workspace_id:R.ws,key,data:value}).select('version').single();
+     if(!error){R.ver[key]=data.version;R.last[key]=json;break}
+     if(error.code!=='23505')throw error;
+     const d=await fetchDoc(key);R.ver[key]=d?d.version:null;continue}
+    const {data,error}=await SB.from('documents').update({data:value,version:v+1}).eq('workspace_id',R.ws).eq('key',key).eq('version',v).select('version');
+    if(!error&&data&&data.length){R.ver[key]=data[0].version;R.last[key]=json;break}
+    if(error&&error.code!=='40001')throw error;
+    // outra pessoa salvou antes: a versão dela vai para o histórico e a sua fica por cima
+    const d=await fetchDoc(key);R.ver[key]=d?d.version:null;
+    if(tries===2)throw new Error('Conflito de versão');
+   }
+   say('ok');
+  }catch(e){say(/Failed to fetch|NetworkError|Load failed/i.test(e&&e.message||'')?'offline':'error',CERR(e));
+   clearTimeout(R.timers['retry'+key]);R.timers['retry'+key]=setTimeout(()=>save(key,value),8000)}
+  finally{R.busy[key]=false;if(R.again[key]!==undefined){const nv=R.again[key];delete R.again[key];save(key,nv)}}
+ };
+ const queue=(key,value,ms)=>{clearTimeout(R.timers[key]);R.timers[key]=setTimeout(()=>save(key,value),ms==null?1200:ms)};
+
+ const start=async session=>{
+  if(R.starting)return;R.starting=true;
+  setMe(session.user);say('saving','Carregando…');
+  try{
+   const {data,error}=await SB.rpc('ensure_workspace');if(error)throw error;
+   const w=data&&data[0];if(!w)throw new Error('Estúdio não encontrado.');
+   R.ws=w.workspace_id;R.role=w.role;setWs(w);
+   const {data:docs,error:e2}=await SB.from('documents').select('key,data,version').eq('workspace_id',R.ws);if(e2)throw e2;
+   const dono=lsGet('painel-dono'),migrar=!dono||dono===session.user.id;lsSet('painel-dono',session.user.id);
+   const by=Object.fromEntries((docs||[]).map(d=>[d.key,d]));
+   if(by.painel)applyRemote('painel',by.painel);
+   else if(R.role!=='viewer'&&migrar)await save('painel',JSON.parse(lsGet(KEY)||'null')||S);
+   for(const k of Object.keys(IFR_KEYS)){
+    if(by[k])applyRemote(k,by[k]);
+    else if(R.role!=='viewer'&&migrar){const loc=lsGet(IFR_KEYS[k]);if(loc){try{await save(k,JSON.parse(loc))}catch(e){}}}
+   }
+   if(R.chan)SB.removeChannel(R.chan);
+   R.chan=SB.channel('docs-'+R.ws).on('postgres_changes',{event:'*',schema:'public',table:'documents',filter:'workspace_id=eq.'+R.ws},async p=>{
+    const n=p.new||{};const key=n.key;if(!key||R.busy[key])return;
+    if(n.version!=null&&R.ver[key]!=null&&n.version<=R.ver[key])return;
+    try{const d=await fetchDoc(key);if(d&&(R.ver[key]==null||d.version>R.ver[key]))applyRemote(key,d)}catch(e){}
+   }).subscribe();
+   say(R.role==='viewer'?'readonly':'ok');setPhase('ready');
+  }catch(e){say('error',CERR(e));setPhase('ready')}
+  finally{R.starting=false}
+ };
+
+ useEffect(()=>{let off=false,sub=null;
+  (async()=>{
+   const sb=sbClient();
+   if(!sb||!(await reachable())){if(!off){setPhase('local');say('local')}return}
+   const {data:{session}}=await sb.auth.getSession();
+   sub=sb.auth.onAuthStateChange((ev,ses)=>{
+    if(ev==='PASSWORD_RECOVERY'){setPhase('recovery');return}
+    if(ev==='SIGNED_OUT'){R.ws=null;R.role=null;R.ver={};R.last={};setMe(null);setWs(null);setPhase('login')}
+    if(ev==='SIGNED_IN'&&ses&&!R.ws)setTimeout(()=>start(ses),0);
+   }).data.subscription;
+   if(off)return;
+   if(/type=recovery/.test(location.hash)){setPhase('recovery');return}
+   if(session)await start(session);else setPhase('login');
+  })();
+  return()=>{off=true;sub&&sub.unsubscribe()}},[]);
+
+ // salva o painel quando ele muda (o que veio do banco não volta para o banco)
+ R.cur=S;
+ useEffect(()=>{if(phase!=='ready'||!R.ws)return;if(R.applying){R.applying=false;R.last.painel=JSON.stringify(S);return}queue('painel',S)},[S,phase]);
+ // Golpini e Polark gravam no navegador; o painel percebe e envia para o banco
+ useEffect(()=>{const f=e=>{if(phase!=='ready'||!R.ws)return;const k=Object.keys(IFR_KEYS).find(x=>IFR_KEYS[x]===e.key);if(!k||e.newValue==null)return;try{queue(k,JSON.parse(e.newValue))}catch(x){}};
+  window.addEventListener('storage',f);return()=>window.removeEventListener('storage',f)},[phase]);
+ // avisa antes de fechar se ainda há algo para salvar
+ useEffect(()=>{const f=e=>{if(st.status==='saving'||st.status==='error'||st.status==='offline'){e.preventDefault();e.returnValue=''}};window.addEventListener('beforeunload',f);return()=>window.removeEventListener('beforeunload',f)},[st.status]);
+ useEffect(()=>{const on=()=>{if(phase==='ready'&&R.ws){R.last.painel='';queue('painel',R.cur,0)}},off=()=>say('offline','Sem internet: o que você fizer fica guardado neste navegador até a conexão voltar.');
+  window.addEventListener('online',on);window.addEventListener('offline',off);return()=>{window.removeEventListener('online',on);window.removeEventListener('offline',off)}},[phase,st.status]);
+
+ return {phase,setPhase,st,me,ws,ifr,role:ws&&ws.role,
+  signIn:async(email,pw)=>{const {error}=await SB.auth.signInWithPassword({email:email.trim(),password:pw});if(error)throw new Error(CERR(error))},
+  signUp:async(email,pw)=>{const {data,error}=await SB.auth.signUp({email:email.trim(),password:pw,options:{emailRedirectTo:location.origin+location.pathname}});if(error)throw new Error(CERR(error));return data},
+  reset:async email=>{const {error}=await SB.auth.resetPasswordForEmail(email.trim(),{redirectTo:location.origin+location.pathname});if(error)throw new Error(CERR(error))},
+  newPassword:async pw=>{const {error}=await SB.auth.updateUser({password:pw});if(error)throw new Error(CERR(error));history.replaceState(null,'',location.pathname+'#geral');const {data:{session}}=await SB.auth.getSession();if(session)await start(session)},
+  signOut:async()=>{Object.values(R.timers).forEach(clearTimeout);await SB.auth.signOut();[KEY,OLDKEY,'painel-dono',...Object.values(IFR_KEYS)].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});location.hash='geral';location.reload()},
+  members:async()=>{const {data,error}=await SB.rpc('list_members',{ws:R.ws});if(error)throw new Error(CERR(error));return data||[]},
+  setMember:async(email,role)=>{const {error}=await SB.rpc('set_member',{ws:R.ws,member_email:email.trim(),member_role:role});if(error)throw new Error(CERR(error))},
+  removeMember:async email=>{const {error}=await SB.rpc('remove_member',{ws:R.ws,member_email:email});if(error)throw new Error(CERR(error))},
+  history:async key=>{const {data,error}=await SB.from('document_history').select('version,saved_at').eq('workspace_id',R.ws).eq('key',key).order('version',{ascending:false}).limit(30);if(error)throw new Error(CERR(error));return data||[]},
+  restore:async(key,version)=>{const {data,error}=await SB.from('document_history').select('data').eq('workspace_id',R.ws).eq('key',key).eq('version',version).single();if(error)throw new Error(CERR(error));applyRemote(key,{data:data.data,version:R.ver[key]});R.last[key]='';await save(key,data.data)}
+ };
+}
+
+function LoginScreen({cl}){
+ const [mode,setMode]=useState(cl.phase==='recovery'?'recovery':'in'),[email,setEmail]=useState(''),[pw,setPw]=useState(''),[msg,setMsg]=useState(''),[ok,setOk]=useState(''),[busy,setBusy]=useState(false);
+ const go=async e=>{e.preventDefault();setMsg('');setOk('');
+  if(mode!=='forgot'&&mode!=='in'&&pw.length<10){setMsg('Use uma senha com pelo menos 10 caracteres.');return}
+  setBusy(true);
+  try{
+   if(mode==='in')await cl.signIn(email,pw);
+   else if(mode==='up'){const d=await cl.signUp(email,pw);if(!d.session)setOk('Conta criada. Abra o e-mail que enviamos e clique no link para confirmar; depois entre aqui.')}
+   else if(mode==='forgot'){await cl.reset(email);setOk('Se o e-mail tiver conta, enviamos um link para criar uma senha nova.')}
+   else if(mode==='recovery'){await cl.newPassword(pw);setOk('Senha alterada.')}
+  }catch(x){setMsg(x.message)}finally{setBusy(false)}};
+ const T={in:['Entrar no painel','Entrar'],up:['Criar conta','Criar conta'],forgot:['Recuperar senha','Enviar link'],recovery:['Nova senha','Salvar senha']}[mode];
+ return h('div',{className:'login'},h('form',{className:'lbox',onSubmit:go},
+  h('div',{className:'brand'},h('span',{className:'logo'},h('svg',{viewBox:'0 0 24 24',width:13,height:13},h('path',{d:'M8 6l10 6-10 6z',style:{fill:'var(--on)'}}))),h('span',{className:'bt'},'Estúdio')),
+  h('h2',null,T[0]),
+  mode!=='recovery'&&h('label',null,'E-mail',h('input',{type:'email',required:true,autoComplete:'email',value:email,onChange:e=>setEmail(e.target.value)})),
+  mode!=='forgot'&&h('label',null,mode==='recovery'?'Senha nova':'Senha',h('input',{type:'password',required:true,minLength:mode==='in'?1:10,autoComplete:mode==='in'?'current-password':'new-password',value:pw,onChange:e=>setPw(e.target.value)})),
+  msg&&h('p',{className:'lerr',role:'alert'},msg),ok&&h('p',{className:'lok',role:'status'},ok),
+  h('button',{className:'pri',type:'submit',disabled:busy},busy?'Aguarde…':T[1]),
+  h('div',{className:'lrow'},
+   mode!=='in'&&h('button',{type:'button',className:'lk',onClick:()=>{setMode('in');setMsg('');setOk('')}},'Já tenho conta'),
+   mode==='in'&&h('button',{type:'button',className:'lk',onClick:()=>{setMode('up');setMsg('');setOk('')}},'Criar conta'),
+   mode==='in'&&h('button',{type:'button',className:'lk',onClick:()=>{setMode('forgot');setMsg('');setOk('')}},'Esqueci a senha')),
+  h('p',{className:'lnote'},'Só e-mails liberados pelo dono do estúdio conseguem criar conta.')));
+}
+
+function CloudChip({cl,cur}){
+ const s=cl.st.status;
+ const t={ok:'Salvo na nuvem',saving:'Salvando…',error:'Erro ao salvar',offline:'Sem conexão',readonly:'Só leitura',local:'Só neste navegador'}[s]||'Conta';
+ return h('a',{className:'nav cchip s-'+(s||'x')+(cur==='conta'?' on':''),href:'#conta',title:cl.st.msg||t},h(Icon,{d:'M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 8.5a4.75 4.75 0 0 1-.5 9.5z'}),h('span',{className:'nm'},t),h('i',{className:'cdot2'}));
+}
+
+function AccountPage({cl}){
+ const [list,setList]=useState(null),[email,setEmail]=useState(''),[role,setRole]=useState('editor'),[msg,setMsg]=useState(''),[hist,setHist]=useState(null),[hk,setHk]=useState('painel');
+ const owner=cl.role==='owner';
+ const loadM=()=>cl.members().then(setList).catch(e=>setMsg(e.message));
+ useEffect(()=>{if(cl.phase==='ready'&&cl.ws)loadM()},[cl.phase,cl.ws&&cl.ws.workspace_id]);
+ useEffect(()=>{if(cl.phase==='ready'&&cl.ws)cl.history(hk).then(setHist).catch(e=>setMsg(e.message))},[hk,cl.phase,cl.ws&&cl.ws.workspace_id]);
+ if(cl.phase==='local')return h('div',{className:'view'},h('div',{className:'vh'},h('div',null,h('h2',null,'Conta e banco de dados'),h('p',null,'Aqui o painel está salvando só neste navegador. Abra o painel pelo endereço onde ele está hospedado para entrar e salvar no banco de dados.'))));
+ const fmt=d=>new Date(d).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'});
+ return h('div',{className:'view acct'},
+  h('div',{className:'vh'},h('div',null,h('h2',null,'Conta e banco de dados'),h('p',null,(cl.me&&cl.me.email)+' · '+({owner:'dono',editor:'editor',viewer:'só leitura'}[cl.role]||'')+' · '+(cl.st.msg||({ok:'tudo salvo na nuvem',saving:'salvando…',readonly:'você só pode ver'}[cl.st.status]||'')))),h('button',{onClick:()=>cl.signOut()},'Sair')),
+  msg&&h('p',{className:'lerr',role:'alert'},msg),
+  h('section',{className:'blk'},h('h3',null,'Quem acessa este estúdio'),
+   list?list.map(m=>h('div',{key:m.email,className:'it'},h('div',{className:'r'},h('b',null,m.email),h('span',{className:'sp'}),h('span',{className:'tag'+(m.role==='owner'?' y':'')},{owner:'dono',editor:'editor',viewer:'só leitura'}[m.role]),
+    owner&&m.role!=='owner'&&h('button',{className:'lk',onClick:()=>cl.removeMember(m.email).then(loadM).catch(e=>setMsg(e.message))},'Remover')))):h('p',null,'Carregando…'),
+   owner&&h('form',{className:'mform',onSubmit:e=>{e.preventDefault();setMsg('');cl.setMember(email,role).then(()=>{setEmail('');loadM()}).catch(x=>setMsg(x.message))}},
+    h('input',{type:'email',required:true,placeholder:'e-mail da pessoa (ela precisa ter criado a conta)',value:email,onChange:e=>setEmail(e.target.value),'aria-label':'E-mail do membro'}),
+    h('select',{value:role,onChange:e=>setRole(e.target.value),'aria-label':'Papel'},h('option',{value:'editor'},'Editor'),h('option',{value:'viewer'},'Só leitura')),
+    h('button',{className:'pri',type:'submit'},'Adicionar'))),
+  h('section',{className:'blk'},h('h3',null,'Versões anteriores (backup automático)'),
+   h('div',{className:'chips'},['painel','golpini','polark'].map(k=>h('button',{key:k,'aria-pressed':hk===k,onClick:()=>setHk(k)},{painel:'Painel',golpini:'Family Golpini',polark:'Polark'}[k]))),
+   hist?(hist.length?hist.slice(0,15).map(v=>h('div',{key:v.version,className:'it'},h('div',{className:'r'},h('span',null,'Versão '+v.version+' · '+fmt(v.saved_at)),h('span',{className:'sp'}),cl.role!=='viewer'&&h('button',{className:'lk',onClick:()=>cl.restore(hk,v.version).then(()=>setMsg('Versão '+v.version+' restaurada.')).catch(e=>setMsg(e.message))},'Restaurar')))):h('p',null,'Ainda não há versões anteriores.')):h('p',null,'Carregando…')));
+}
+
+const GPAGES={golpini:{src:'golpini.html',t:'Family Golpini'},polark:{src:'polark.html',t:'Polark'}};
 function App(){
+ const [gpSeen,setGpSeen]=useState({});
  const [theme,setTheme]=useState(()=>{try{return JSON.parse(localStorage.getItem('painel-tema'))||{id:'estudio'}}catch(e){return {id:'estudio'}}});
  useEffect(()=>{applyTheme(theme);try{localStorage.setItem('painel-tema',JSON.stringify(theme))}catch(e){}},[theme]);
  const [S,setS]=useState(()=>ensure(load())),[r,setR]=useState(route()),[open,setOpen]=useState(null),[menu,setMenu]=useState(false),[full,setFull]=useState(false),[col,setCol]=useState(()=>{try{return localStorage.getItem('painel-menu')==='1'}catch(e){return false}});
  useEffect(()=>{try{localStorage.setItem('painel-menu',col?'1':'0')}catch(e){}},[col]);
  useEffect(()=>{try{localStorage.setItem(KEY,JSON.stringify(S));setFull(false)}catch(e){setFull(true)}},[S]);
+ const cl=useCloud(S,setS);
  useEffect(()=>{const f=()=>{setR(route());setOpen(null);setMenu(false)};window.addEventListener('hashchange',f);return()=>window.removeEventListener('hashchange',f)},[]);
  const isSb=r.endsWith('-storyboard'),cid=r.startsWith('canal-')?r.replace(/-storyboard$/,''):null;
  const c=cid?S.channels.find(x=>x.id===cid):null;
@@ -1593,27 +1879,39 @@ function App(){
  const delCh=()=>{setS(p=>{const n=structuredClone(p);n.channels=n.channels.filter(x=>x.id!==cid);n.stories=n.stories.filter(x=>x.ch!==cid);return n});location.hash='canais'};
  const addNote=()=>{const id='n'+Date.now();set(c=>{c.nodes.push({id,type:'card',position:{x:0,y:330},data:{kind:'note',label:'Nova nota',text:''}})});setTimeout(()=>setOpen(id),0)};
  const relayout=()=>set(c=>{c.nodes.forEach(n=>{const p=LAYOUT[n.data.kind];if(p)n.position={x:p[0],y:p[1]}})});
- const cur=isCh?'canais':r==='aparencia'?'aparencia':(NAV.some(n=>n.id===r)?r:'geral');
- const count={canais:S.channels.length,personagens:S.chars.length,animais:S.animals.length,objetos:S.objects.length,animacoes:S.anims.length};
+ const aniR=r.startsWith('animais')?r.slice(7):null,aniG=aniR&&aniR.length>1?aniR.slice(1).split('~')[0]:null,aniFocus=aniR&&aniR.includes('~')?aniR.split('~')[1]:null;
+ useEffect(()=>{if(aniR&&aniR.length>1&&!(aniG&&PASTAS[aniG]))history.replaceState(null,'','#animais')},[r]);
+ const cur=aniR!=null?'animais':isCh?'canais':r==='aparencia'?'aparencia':r==='conta'?'conta':(NAV.some(n=>n.id===r)?r:r.startsWith('objetos-')?'objetos':'geral');
+ useEffect(()=>{if(r.startsWith('objetos-'))history.replaceState(null,'','#objetos')},[r]);
+ const count={canais:S.channels.length,personagens:S.chars.length,animais:ANIMAIS.length,objetos:S.objects.length,animacoes:S.anims.length};
  const side=h('nav',{className:'side'+(menu?' open':''),'aria-label':'Menu'},
   h('a',{className:'brand',href:'#geral'},h('span',{className:'logo'},h('svg',{viewBox:'0 0 24 24',width:13,height:13},h('path',{d:'M8 6l10 6-10 6z',style:{fill:'var(--on)'}}))),h('span',{className:'bt'},'Estúdio')),
   NAV.map((n,i)=>n.sec?[h('div',{key:'d'+i,className:'sdiv',role:'separator'}),h('div',{key:i,className:'sh'},n.sec)]:h('a',{key:n.id,className:'nav'+(cur===n.id?' on':''),href:'#'+n.id,title:n.l},h(Icon,{d:n.ic}),h('span',{className:'nm'},n.l),count[n.id]!=null&&h('span',{className:'ct'},count[n.id]))),
+  h(CloudChip,{cl,cur}),
   h('a',{className:'nav pal'+(cur==='aparencia'?' on':''),href:'#aparencia',title:'Aparência'},h(Icon,{d:'M12 3a9 9 0 1 0 0 18c1 0 1.6-.8 1.6-1.6 0-.9-.7-1.4-.7-2.2 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z M7.5 11.5h.01 M9.5 7.5h.01 M14.5 7.5h.01'}),h('span',{className:'nm'},'Aparência')),
   h('button',{className:'round',onClick:()=>setCol(!col),'aria-label':col?'Expandir menu':'Recolher menu',title:col?'Expandir menu':'Recolher menu','aria-expanded':!col},h(Icon,{d:'M14.5 7l-5 5 5 5'})));
- let body,title=cur==='aparencia'?'Aparência':(NAV.find(n=>n.id===cur)||{}).l;
+ useEffect(()=>{if(GPAGES[cur]&&!gpSeen[cur])setGpSeen(o=>Object.assign({},o,{[cur]:1}))},[cur]);
+ let body,title=cur==='conta'?'Conta':cur==='aparencia'?'Aparência':(NAV.find(n=>n.id===cur)||{}).l;
  if(c)body=isSb?h(Storyboard,{key:c.id,S,upd,ch:c}):h(ReactFlowProvider,{key:c.id},h(Canvas,{c,S,set,nodes,edges,open,setOpen,delCh,sum,setSum}));
  else if(isCh)body=h(Gallery,{S,addCh});
  else if(cur==='aparencia')body=h(Appearance,{theme,setTheme});
+ else if(cur==='conta')body=h(AccountPage,{cl});
+ else if(GPAGES[cur])body=null;
+ else if(aniG&&PASTAS[aniG])body=h(ReactFlowProvider,{key:aniG+(aniFocus||'')},h(AnimalFlow,{g:aniG,S,upd,focus:aniFocus}));
+ else if(cur==='animais')body=h(AnimalsHome,{S});
  else if(LIBS[cur])body=h(Library,{key:cur,S,upd,lib:cur});
  else body=h(Overview,{S,upd});
+ if(cl.phase==='checking')return h('div',{className:'login'},h('p',{className:'lnote'},'Conectando ao banco de dados…'));
+ if(cl.phase==='login'||cl.phase==='recovery')return h(LoginScreen,{cl,key:cl.phase});
  return h('div',{className:'app'+(col?' col':'')},side,h('div',{className:'scrim'+(menu?' open':''),onClick:()=>setMenu(false)}),
   h('main',{className:'main'},
-   h('div',{className:'bar'},h('button',{className:'menu ic',onClick:()=>setMenu(true),'aria-label':'Abrir menu'},'☰'),
-    c?[h('a',{key:'b',className:'back',href:'#canais'},h(Icon,{d:'M14.5 7l-5 5 5 5'}),'Canais'),h('span',{key:'n',className:'chn'},h('span',{className:'cdot',style:{background:TONES[c.tone]||'var(--y)'}}),c.name),
+   h('div',{className:'bar'+(cur==='golpini'||cur==='polark'?' gpbar':'')},h('button',{className:'menu ic',onClick:()=>setMenu(true),'aria-label':'Abrir menu'},'☰'),
+    aniG&&PASTAS[aniG]?[h('a',{key:'b',className:'back',href:'#animais'},h(Icon,{d:'M14.5 7l-5 5 5 5'}),'Animais'),h('span',{key:'n',className:'chn'},PASTAS[aniG]),h('span',{key:'c',className:'tag'},ANIMAIS.filter(a=>a.grupo===aniG).length+' animais')]:c?[h('a',{key:'b',className:'back',href:'#canais'},h(Icon,{d:'M14.5 7l-5 5 5 5'}),'Canais'),h('span',{key:'n',className:'chn'},h('span',{className:'cdot',style:{background:TONES[c.tone]||'var(--y)'}}),c.name),
       h('nav',{key:'t',className:'wtabs','aria-label':'Área do canal'},h('a',{href:'#'+c.id,className:isSb?'':'on','aria-current':isSb?null:'page'},h(Icon,{d:'M5 6a2 2 0 1 0 .01 0 M19 18a2 2 0 1 0 .01 0 M7 6h5a3 3 0 0 1 3 3v6a3 3 0 0 0 3 3'}),'Fluxo'),h('a',{href:'#'+c.id+'-storyboard',className:isSb?'on':'','aria-current':isSb?'page':null},h(Icon,{d:SBIC}),'Storyboard')),
       h('span',{key:'s',className:'sp'}),!isSb&&h('button',{key:'r',className:'iconbtn',onClick:relayout,title:'Reorganizar cards','aria-label':'Reorganizar cards'},h(Icon,{d:'M4 4h6v6H4z M14 14h6v6h-6z M14 7h6 M17 4v6 M4 17h6'})),!isSb&&h('button',{key:'a',className:'iconbtn',onClick:addNote,title:'Nova nota','aria-label':'Nova nota'},h(Icon,{d:KINDS.note.ic})),!isSb&&h('button',{key:'m',className:'iconbtn'+(sum?' on':''),onClick:()=>setSum(!sum),title:sum?'Esconder resumo':'Mostrar resumo','aria-label':'Resumo do canal','aria-pressed':sum},h(Icon,{d:'M4 4h16v16H4z M15 4v16'}))]:h('h1',null,title)),
    full&&h('div',{className:'toast',role:'status'},'O armazenamento do navegador encheu: remova algumas imagens para salvar.'),
-   body));
+   body,
+   Object.keys(GPAGES).filter(k=>gpSeen[k]||cur===k).map(k=>h('div',{key:'gp-'+k+'-'+(cl.ifr[k]||0),className:'gpwrap',style:cur===k?null:{display:'none'}},h('iframe',{src:GPAGES[k].src,title:GPAGES[k].t,className:'gpframe'})))));
 }
 ReactDOM.createRoot(document.getElementById('root')).render(h(App));
 }

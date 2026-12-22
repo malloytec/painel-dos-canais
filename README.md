@@ -1,30 +1,68 @@
 # Painel dos Canais
 
-Painel de estúdio para organizar vários canais do YouTube: produção de cada canal, storyboard das histórias e uma biblioteca de personagens, animais, objetos e animações do Blender.
+Painel de estúdio para canais do YouTube: visão geral da produção, canais com fluxo e storyboard, Family Golpini, Polark, biblioteca de personagens, animais, objetos e animações, e troca de tema.
 
-## O que tem
+É um site estático (HTML + JavaScript, sem etapa de build). Ele salva os dados num banco de dados **Supabase** quando a pessoa entra com a conta. Se o banco não estiver acessível, o painel continua funcionando e salva só no navegador.
 
-- **Visão geral**: um monitor e um celular com cenas animadas (feitas em código), o nome dos canais em produção trocando a cada 10 segundos e os vídeos que podem sair hoje.
-- **Canais**: grade com todos os canais. Cada canal tem:
-  - **Fluxo**: cards conectados (Referências → Ideias → Roteiro → Blender → Edição → Publicados), com imagens, caixas de link e notas pelo botão direito. Clicar num card abre o modal de opções.
-  - **Storyboard**: histórias do canal, cena por cena, com imagem, plano e duração.
-- **Biblioteca**: personagens (protagonistas e NPCs), animais, objetos e animações, com foto, arquivo `.blend` e fonte.
-- **Aparência**: 9 temas prontos e um personalizado.
+## Arquivos
 
-## Como abrir
+| Arquivo | O que é |
+|---|---|
+| `index.html` | O painel |
+| `golpini.html` | Área de trabalho Family Golpini (aberta dentro do painel) |
+| `polark.html` | Área de trabalho Polark (aberta dentro do painel) |
+| `animais/` | Fotos dos 95 animais da seção Animais |
+| `supabase/schema.sql` | Tabelas, regras de segurança e funções do banco |
+| `supabase/teste_seguranca.sql` | Teste das regras de segurança (desfaz tudo no final) |
 
-É um arquivo só. Basta abrir o `index.html` no navegador, ou publicar a pasta em qualquer hospedagem de sites estáticos (GitHub Pages, Netlify, Vercel).
+## Banco de dados (Supabase)
 
-Precisa de internet na primeira abertura para carregar o React e o React Flow pelo CDN `unpkg.com` e as fontes do Google Fonts.
+O projeto já existe: **painel-dos-canais** (região São Paulo), na organização **Malloytec Studio**. O endereço e a chave pública estão no topo do bloco `// ---------- banco de dados (Supabase) ----------` dentro de `index.html` (constante `CLOUD`).
 
-## Onde ficam os dados
+A chave que fica no código é a **publishable**, feita para ficar no navegador. Quem protege os dados são as regras RLS do banco. **Nunca** coloque a chave secreta (`sb_secret_...`) nem a senha do banco neste repositório.
 
-Tudo o que você cadastra (canais, vídeos, histórias, imagens, tema escolhido) fica salvo **no navegador de quem usa** (`localStorage`). Cada pessoa e cada aparelho têm os seus próprios dados, e nada é enviado para um servidor.
+### Como os dados ficam guardados
 
-As imagens são reduzidas para no máximo 900 px antes de salvar, mas o navegador tem um limite de espaço (normalmente 5 MB). Se ele encher, o painel mostra um aviso.
+- `workspaces`: o estúdio da equipe.
+- `workspace_members`: quem acessa o estúdio, com o papel `owner` (dono), `editor` (lê e salva) ou `viewer` (só lê).
+- `documents`: o estado salvo de cada parte, com as chaves `painel`, `golpini` e `polark`, em JSON e com número de versão.
+- `document_history`: backup automático das 30 versões anteriores de cada documento. Pode ser restaurado na tela **Conta**.
+- `private.allowed_emails`: só esses e-mails conseguem criar conta.
 
-## Tecnologia
+### Regras de segurança
 
-- React 18 e React Flow 11 (via CDN, sem etapa de build)
-- Animações em Canvas 2D, que pausam quando saem da tela ou quando a aba fica em segundo plano
-- Respeita a opção do sistema de reduzir animações
+- RLS está ligado em todas as tabelas, e o papel `anon` não tem nenhuma permissão.
+- Quem não é membro de um estúdio não vê nem altera nada dele.
+- Cada gravação exige a versão certa. Se duas pessoas salvam ao mesmo tempo, nada se perde: a versão anterior vai para o histórico.
+- O dono do estúdio não pode ser trocado nem removido.
+- Funções auxiliares ficam no schema `private`, fora da API.
+- Senhas precisam ter pelo menos 10 caracteres, com letras e números.
+- É preciso confirmar o e-mail antes do primeiro acesso.
+
+Para conferir: rode `supabase/teste_seguranca.sql` no SQL Editor. O resultado aparece como mensagem começando com `RESULTADO`, e tudo deve vir `ok`.
+
+### Liberar uma pessoa nova (por exemplo, o sócio)
+
+1. No SQL Editor do Supabase, rode o comando abaixo, trocando pelo e-mail da pessoa:
+   ```sql
+   insert into private.allowed_emails(email) values ('email.da.pessoa@exemplo.com');
+   ```
+2. A pessoa abre o painel, clica em **Criar conta**, confirma o e-mail e entra.
+3. O dono abre **Conta** no menu do painel, digita o e-mail da pessoa, escolhe **Editor** e clica em **Adicionar**.
+
+### Ao hospedar o painel
+
+Em **Authentication → URL Configuration** no Supabase:
+
+- **Site URL**: coloque o endereço onde o painel ficou (por exemplo `https://seu-dominio.com/`).
+- **Redirect URLs**: adicione o mesmo endereço.
+
+Sem isso, os links de confirmação de e-mail e de recuperação de senha levam para o endereço padrão.
+
+O painel precisa ser servido por HTTPS a partir da raiz dos arquivos, mantendo `golpini.html`, `polark.html` e `animais/` ao lado de `index.html`. Qualquer hospedagem estática serve: GitHub Pages, Vercel, Netlify ou Cloudflare Pages.
+
+## Desenvolvimento
+
+O código fica em `index.html`, escrito em React 18 com `React.createElement`, sem JSX e sem build. React Flow 11 e supabase-js 2.120.0 vêm de CDN com versão fixa.
+
+Para testar localmente, rode `python3 -m http.server` e abra `http://localhost:8000`.
